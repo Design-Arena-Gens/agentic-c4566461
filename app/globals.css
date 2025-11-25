@@ -1,0 +1,26 @@
+:root{--bg:#0f172a;--fg:#e2e8f0;--muted:#94a3b8;--brand:#10b981;--brand-2:#0ea5e9;--card:#111827;--border:#1f2937}
+*{box-sizing:border-box}
+html,body{padding:0;margin:0;height:100%}
+body{background:radial-gradient(1200px 600px at 10% -10%, rgba(16,185,129,.2), transparent), radial-gradient(1200px 600px at 110% 10%, rgba(14,165,233,.2), transparent), var(--bg);color:var(--fg);font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji"}
+.container{max-width:1080px;margin:0 auto;padding:24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:48px 0}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(16,185,129,.12);color:#d1fae5;border:1px solid rgba(16,185,129,.3);padding:6px 10px;border-radius:999px;font-size:12px}
+.title{font-size:48px;line-height:1.1;margin:16px 0}
+.subtitle{font-size:18px;color:var(--muted);max-width:64ch}
+.cta{display:flex;gap:12px;margin-top:24px}
+.button{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:white;border:none;padding:14px 18px;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 10px 16px rgba(16,185,129,.2)}
+.button.secondary{background:transparent;border:1px solid var(--border);color:var(--fg)}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));border:1px solid var(--border);border-radius:16px;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.section{padding:56px 0}
+.section h2{font-size:28px;margin-bottom:12px}
+.kicker{color:var(--brand)}
+.footer{border-top:1px solid var(--border);padding:28px 0;margin-top:56px;color:var(--muted);font-size:14px}
+.disclaimer{font-size:12px;color:#a3a3a3;line-height:1.6}
+.img-wrap{position:relative;aspect-ratio:1/1.1;border-radius:20px;overflow:hidden;border:1px solid var(--border);background:radial-gradient(240px 160px at 20% 10%, rgba(16,185,129,.18), transparent), radial-gradient(260px 200px at 120% 20%, rgba(14,165,233,.18), transparent), var(--card)}
+.pill{position:absolute;inset:auto 16px 16px auto;background:rgba(255,255,255,.06);border:1px solid var(--border);padding:10px 12px;border-radius:999px;color:#d1d5db;font-size:12px;backdrop-filter: blur(6px)}
+.list{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.list li{display:flex;gap:10px;align-items:flex-start}
+.check{color:#34d399}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.title{font-size:36px}.grid{grid-template-columns:1fr}}
